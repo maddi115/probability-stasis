@@ -8,7 +8,7 @@ in a single shot, showing the highest high quality few probabilities less than 5
 
 
 
-
+and what does it do? in (≤35 words): << give this prompt to Ai to see what it says it does 
 ----what it does for Ai :
 What it does (≤35 words):
 
